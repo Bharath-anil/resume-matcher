@@ -1,0 +1,9 @@
+Resume vs Job Description Match Result
+
+Matched Skills-python(resume:2,jd:1)
+
+Missing Skills:
+- data (jd: 2)
+- pipelines (jd: 1)
+
+Match Percentage: 25.0 %
